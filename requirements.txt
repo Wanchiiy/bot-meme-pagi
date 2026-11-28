@@ -1,0 +1,4 @@
+discord.py
+duckduckgo-search
+aiohttp
+tzdata
